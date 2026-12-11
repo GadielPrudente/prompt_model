@@ -1,0 +1,31 @@
+Gere casos de teste para a funcionalidade descrita abaixo.
+
+Funcionalidade: agendamento de consulta pelo aplicativo
+Produto: aplicativo de uma rede de clínicas, onde o paciente marca, remarca e cancela consultas sem ligar para a recepção
+Quem executa essa ação: paciente já cadastrado, usando o celular, geralmente fora do horário comercial
+
+O caminho principal, passo a passo:
+1. O paciente escolhe a especialidade e a unidade da clínica.
+2. O sistema mostra os horários livres dos próximos 30 dias.
+3. O paciente seleciona um horário e confirma.
+4. O sistema registra a consulta, envia a confirmação por e-mail e mostra o comprovante na tela.
+
+Regras de negócio que valem para essa funcionalidade:
+- O agendamento só é aceito com no mínimo 2 horas de antecedência do horário escolhido.
+- Cada paciente pode ter no máximo 3 consultas futuras marcadas ao mesmo tempo.
+- Paciente com cadastro incompleto, sem CPF ou sem telefone, não consegue concluir o agendamento.
+
+Cubra obrigatoriamente estes tipos de caso:
+- Caminho feliz: a execução completa, sem erro.
+- Caminho alternativo: paciente que remarca uma consulta já existente em vez de criar uma nova.
+- Erro e validação: uma tentativa que viola cada regra listada acima.
+- Borda: horário exatamente 2 horas à frente, horário 1 hora e 59 minutos à frente, e a tentativa de marcar a quarta consulta.
+
+Quero receber 10 casos, em tabela Markdown com as colunas ID, Título, Tipo, Pré-condição, Passos, Resultado esperado.
+
+O que evitar:
+- Não invente campo, botão, tela ou mensagem que não aparece na descrição acima.
+- Não repita o mesmo caso com outro título.
+- Não escreva resultado esperado vago. Diga o que aparece na tela.
+
+Antes da tabela, liste em tópicos qualquer ponto da descrição que esteja ambíguo para você.
