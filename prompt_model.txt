@@ -1,0 +1,31 @@
+Gere casos de teste para a funcionalidade descrita abaixo.
+
+Funcionalidade: [nome da feature]
+Produto: [que sistema é esse e para que ele serve]
+Quem executa essa ação: [perfil de quem usa, e em que situação]
+
+O caminho principal, passo a passo:
+1. [primeira ação da pessoa no sistema]
+2. [o que o sistema faz em resposta]
+3. [ação seguinte]
+4. [como a funcionalidade termina quando tudo dá certo]
+
+Regras de negócio que valem para essa funcionalidade:
+- [regra de validação]
+- [regra de limite]
+- [regra de permissão]
+
+Cubra obrigatoriamente estes tipos de caso:
+- Caminho feliz: a execução completa, sem erro.
+- Caminho alternativo: [variação válida que também precisa funcionar].
+- Erro e validação: uma tentativa que viola cada regra listada acima.
+- Borda: valor no limite exato e valor logo fora do limite.
+
+Quero receber [quantidade] casos, em tabela Markdown com as colunas ID, Título, Tipo, Pré-condição, Passos, Resultado esperado.
+
+O que evitar:
+- Não invente campo, botão, tela ou mensagem que não aparece na descrição acima.
+- Não repita o mesmo caso com outro título.
+- Não escreva resultado esperado vago. Diga o que aparece na tela.
+
+Antes da tabela, liste em tópicos qualquer ponto da descrição que esteja ambíguo para você.
